@@ -123,10 +123,10 @@ visitor's name and email are already captured, so the team can follow up.
  * no entry for it. Update this when the next webinar is scheduled.
  */
 const WEBINAR = {
-  title: 'You’re the Best-Kept Secret in Your Field. That’s the Problem.',
-  when: 'Tuesday, November 24, 2026 — 6 PM CT / 7 PM ET / 4 PM PT',
+  title: 'The Step-by-Step System to Building a Profitable Brand in 2027.',
+  when: 'Thursday, December 17, 2026 — 6 PM CT / 7 PM ET / 4 PM PT',
   // End of the session in UTC (6 PM CST = 00:00 UTC next day; allow 90 minutes).
-  endsAt: Date.parse('2026-11-25T01:30:00Z'),
+  endsAt: Date.parse('2026-12-18T01:30:00Z'),
 }
 
 function describeWebinar(now = Date.now()) {

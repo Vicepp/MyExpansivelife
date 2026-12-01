@@ -49,8 +49,8 @@ function Portrait({ className = '', alt = 'Dr. Nkem Ezeamama' }) {
 const WEBINAR = {
   video: 'https://www.youtube.com/watch?v=zc9V3jmUxBY',
   videoTitle: 'How to Turn LinkedIn Posts Into Business Opportunities',
-  title: 'You’re the Best-Kept Secret in Your Field. That’s the Problem.',
-  date: 'Tuesday, November 24, 2026',
+  title: 'The Step-by-Step System to Building a Profitable Brand in 2027.',
+  date: 'Thursday, December 17, 2026',
   times: '6 PM CT | 7 PM ET | 4 PM PT',
 }
 
@@ -131,18 +131,19 @@ export function WebinarHero() {
               delay={90}
               className="mt-6 font-display text-[38px] leading-display text-forest sm:text-[48px] lg:text-[60px]"
               segments={[
-                { text: 'You’re the Best-Kept Secret in Your Field.' },
-                { text: 'That’s the Problem.', className: 'text-brown' },
+                { text: 'The Step-by-Step System to Building' },
+                { text: 'a Profitable Brand in 2027', className: 'text-brown' },
               ]}
             />
             <Reveal delay={180}>
               <p className="mt-6 max-w-[540px] text-[18px] font-semibold leading-snug text-forest">
-                Great work should never stay hidden.
+                Your expertise is already valuable. Next year, let it pay you.
               </p>
               <p className="mt-3 max-w-[520px] text-[15px] leading-relaxed text-ink/75">
-                You’ve spent years getting very good at what you do. Now let’s make
-                sure the right people know it. Join me live and learn how to turn what
-                you know into opportunities that find you.
+                Most professionals have the skills to build a profitable brand. What
+                they’re missing is a clear plan. Join me live as I walk you through each
+                step, from knowing what to be known for to turning your visibility into
+                real income in 2027.
               </p>
             </Reveal>
             <Reveal delay={270}>
@@ -232,8 +233,8 @@ export function WebinarStats() {
 
 const LESSONS = [
   {
-    title: 'Stop being the best person nobody knows about',
-    body: 'See why skill alone stays invisible, and the simple shift that puts your work in front of the people who can hire, refer, or partner with you.',
+    title: 'Decide what you want to be paid for',
+    body: 'Pick the one problem you want your name tied to, so the right clients, partners and employers know exactly when to call you.',
     icon: (
       <>
         <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
@@ -242,8 +243,8 @@ const LESSONS = [
     ),
   },
   {
-    title: 'Turn what you know into posts people remember',
-    body: 'Get a simple system for sharing your stories, lessons, and point of view, so you always know what to say and never stare at a blank screen again.',
+    title: 'Build trust before the first conversation',
+    body: 'Shape your profile and content so they prove your value at a glance and earn credibility while you’re busy doing your real work.',
     icon: (
       <>
         <path d="M4 20h4L19 9l-4-4L4 16v4z" />
@@ -252,8 +253,8 @@ const LESSONS = [
     ),
   },
   {
-    title: 'Let opportunities come looking for you',
-    body: 'Shape your profile so it works while you’re busy doing your real job, bringing clients, partners, and invitations to your inbox without you chasing anyone.',
+    title: 'Turn your visibility into income',
+    body: 'Map out exactly how your brand will bring in clients, partnerships and paid opportunities in 2027, one step at a time.',
     icon: <path d="M4 20V14M10 20V9M16 20V4M2 20h20" />,
   },
 ]
@@ -596,12 +597,12 @@ export function WebinarPlaybook({ variant = 'bonus' }) {
 
 /**
  * ClickMeeting's registration page for this webinar. Their embed snippet
- * (embed_conference.html?r=18245298510366387) only injects this iframe at a
+ * (embed_conference.html?r=18245298510436685) only injects this iframe at a
  * fixed 1024x768 and forces overflow-x on <body>, so the iframe is rendered
  * directly instead, sized to the card.
  */
 const CLICKMEETING_URL =
-  'https://pheenyxcapital.clickmeeting.com/671341686?popup=off&lang=en&xlang=en'
+  'https://pheenyxcapital.clickmeeting.com/499651266?popup=off&lang=en&xlang=en'
 
 export function WebinarRegister() {
   return (
