@@ -11,7 +11,7 @@ export default function SageFeature({
   title = 'Built for people with something worth saying, and no system for being heard.',
   body = 'You don’t need more motivation you need a space where your ideas can be challenged, refined, and turned into clear action alongside people who are building just like you.',
   videoUrl = 'https://www.youtube.com/watch?v=8znehZDXdaY',
-  videoTitle = 'LinkedIn Unlocked — course introduction',
+  videoTitle = 'The Professional Visibility and Growth Course — course introduction',
   videoCaption,
 }) {
   return (

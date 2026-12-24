@@ -9,7 +9,7 @@ import logo from '../assets/design/logo.svg'
 const LINK_COLUMNS = [
   [
     { label: 'Community', to: '/community' },
-    { label: 'Course', to: '/courses/linkedin-unlocked' },
+    { label: 'Course', to: '/courses/professionalvisibility' },
   ],
   [
     { label: 'Affiliate Programme', to: '/affiliate' },

@@ -493,7 +493,7 @@ export const MXL_POSTS = [
 
 <p>Do not try to be known for everything. Pick one thing you want to be associated with and be relentlessly consistent about it for six months. Narrow reputations travel further than broad ones, because they are easier to remember and easier to refer.</p>
 
-<p>If the practical question is where to start, <a href="/blogs/linkedin-headline-that-gets-you-found">the headline on your profile</a> is fifteen minutes of work and the highest-leverage change available. The full system is <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>.</p>
+<p>If the practical question is where to start, <a href="/blogs/linkedin-headline-that-gets-you-found">the headline on your profile</a> is fifteen minutes of work and the highest-leverage change available. The full system is <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 

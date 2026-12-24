@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/courses/linkedin-unlocked",
+      "destination": "/courses/professionalvisibility",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-unlocked",
+      "destination": "/professionalvisibility",
+      "permanent": true
+    },
+    {
       "source": "/join",
       "destination": "https://community.myexpansivelife.com/c/join-the-community-957bfc",
       "permanent": false

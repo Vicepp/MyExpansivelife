@@ -1,3 +1,7 @@
+# The course was renamed from "LinkedIn Unlocked": old addresses move for good.
+/courses/linkedin-unlocked   /courses/professionalvisibility   301!
+/linkedin-unlocked           /professionalvisibility           301!
+
 # SPA fallback for Netlify. Duplicated in netlify.toml — this file also covers
 # drag-and-drop deploys, where netlify.toml is not read.
 /*    /index.html   200

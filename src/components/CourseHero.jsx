@@ -3,7 +3,7 @@ import Reveal, { CountUp, TextReveal } from './Reveal'
 import { COURSE_URL, WEBINAR_PATH } from '../lib/links'
 import cluster from '../assets/design/course-hero-cluster.png'
 
-/** Figures from the LinkedIn Unlocked sales page. */
+/** Figures from The Professional Visibility and Growth Course sales page. */
 const STATS = [
   { value: '15,000+', label: 'Followers built organically' },
   { value: '$40M+', label: 'Capital raised' },
@@ -49,7 +49,7 @@ export default function CourseHero() {
           <div>
             <Reveal>
               <p className="text-[12px] font-medium uppercase tracking-[0.28em] text-ink/60">
-                MXL Course: LinkedIn Unlocked
+                MXL: The Professional Visibility and Growth Course
               </p>
             </Reveal>
             <TextReveal

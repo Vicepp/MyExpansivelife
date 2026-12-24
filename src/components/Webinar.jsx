@@ -5,12 +5,12 @@ import logo from '../assets/design/logo.svg'
 import logoMark from '../assets/design/logo-mark.png'
 import logoLight from '../assets/design/logo-light.png'
 import familiarPhoto from '../assets/design/webinar-familiar.jpg'
-import playbookPreview from '../assets/design/playbook-preview.jpg'
+import PlaybookCover from './PlaybookCover'
 import VideoEmbed from './VideoEmbed'
 import { LeadFormModal } from './LeadForm'
 
 /**
- * The LinkedIn Unlocked course page: the free webinar funnel, adapted from the
+ * The Professional Visibility and Growth Course page: the free webinar funnel, adapted from the
  * standalone webinar landing page into the site's palette.
  *
  * The date is printed copy; registration is the embedded ClickMeeting form
@@ -491,7 +491,7 @@ const PLAYBOOK = [
 ]
 
 /**
- * The Playbook as a free download (LinkedIn Unlocked course page): the button
+ * The Playbook as a free download (The Professional Visibility and Growth Course page): the button
  * opens LeadConnector's "MXL website LinkedIn Playbook" form in a popup.
  */
 const PLAYBOOK_FORM = {
@@ -507,14 +507,14 @@ const PLAYBOOK_COPY = {
     note: 'Yours when you register',
     eyebrow: 'Free registration bonus',
     intro:
-      'Register for the webinar and I’ll send you my Personal Brand Playbook, the same system I teach inside LinkedIn Unlocked. Here’s what’s inside.',
+      'Register for the webinar and I’ll send you my Personal Brand Playbook, the same system I teach inside The Professional Visibility and Growth Course. Here’s what’s inside.',
   },
   // Course page: a standalone free download.
   download: {
     note: 'Free to download',
     eyebrow: 'Free download',
     intro:
-      'Get my Personal Brand Playbook, the same system I teach inside LinkedIn Unlocked, free. Here’s what’s inside.',
+      'Get my Personal Brand Playbook, the same system I teach inside The Professional Visibility and Growth Course, free. Here’s what’s inside.',
   },
 }
 
@@ -530,14 +530,7 @@ export function WebinarPlaybook({ variant = 'bonus' }) {
             <span className="block rotate-[-4deg] font-script text-[42px] leading-none text-gold">
               {copy.note}
             </span>
-            <img
-              src={playbookPreview}
-              alt="LinkedIn Unlocked: Your Personal Brand Playbook by Dr. Nkem Ezeamama, shown on a tablet"
-              width="1400"
-              height="777"
-              loading="lazy"
-              className="mt-5 w-full rounded-3xl shadow-2xl"
-            />
+            <PlaybookCover className="mt-8" />
           </Reveal>
 
           <Reveal delay={120}>
@@ -674,7 +667,7 @@ export function WebinarFooter() {
             </a>
           </div>
           <div className="mt-8 flex flex-wrap justify-between gap-4 border-t border-white/15 pt-6 text-[13.5px] text-cream/75">
-            <span>LinkedIn Unlocked is a program of My Expansive Life.</span>
+            <span>The Professional Visibility and Growth Course is a program of My Expansive Life.</span>
             <span>© {new Date().getFullYear()} My Expansive Life. All rights reserved.</span>
           </div>
         </div>

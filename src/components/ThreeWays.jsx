@@ -12,15 +12,15 @@ const HOME_WAYS = [
   },
   {
     n: '02',
-    title: 'LinkedIn Unlocked',
+    title: 'The Professional Visibility and Growth Course',
     body: 'A practical, step-by-step system for turning your LinkedIn presence into real visibility, leads and revenue.',
     cta: 'Explore the Course',
-    to: '/courses/linkedin-unlocked',
+    to: '/courses/professionalvisibility',
   },
   {
     n: '03',
     title: 'Affiliate Programme',
-    body: "Share LinkedIn Unlocked with people who'd genuinely benefit, and earn 20% on every enrolment you bring in.",
+    body: "Share The Professional Visibility and Growth Course with people who'd genuinely benefit, and earn 20% on every enrolment you bring in.",
     cta: 'Become an affiliate',
     to: '/affiliate',
   },

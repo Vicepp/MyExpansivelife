@@ -98,7 +98,7 @@ export const LINKEDIN_POSTS = [
 
 <p>If you want the mechanics from the source, LinkedIn documents how the feed and profile surfaces work in its <a href="https://www.linkedin.com/help/linkedin" target="_blank" rel="noopener noreferrer">official help centre</a>. And if you want to know what to actually write once you are showing up consistently, start with <a href="/blogs/what-to-post-on-linkedin-five-post-types">the five post types that build visibility</a>.</p>
 
-<p>Working through this with structure and other people beats working through it alone. That is what <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a> is for.</p>
+<p>Working through this with structure and other people beats working through it alone. That is what <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a> is for.</p>
 `.trim(),
   },
 
@@ -196,7 +196,7 @@ export const LINKEDIN_POSTS = [
 
 <p>LinkedIn's own <a href="https://www.linkedin.com/help/linkedin/answer/a522735" target="_blank" rel="noopener noreferrer">guidance on editing your profile</a> covers the mechanics of where to make the change.</p>
 
-<p>Rewrite it today. It takes fifteen minutes and it is the highest-leverage fifteen minutes available to you on the platform. If you want the full profile treated as one system — banner, headline, About, featured — that is <a href="/courses/linkedin-unlocked">module two of LinkedIn Unlocked</a>.</p>
+<p>Rewrite it today. It takes fifteen minutes and it is the highest-leverage fifteen minutes available to you on the platform. If you want the full profile treated as one system — banner, headline, About, featured — that is <a href="/courses/professionalvisibility">module two of The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 
@@ -298,7 +298,7 @@ export const LINKEDIN_POSTS = [
 
 <p>LinkedIn's <a href="https://www.linkedin.com/help/linkedin/answer/a522735" target="_blank" rel="noopener noreferrer">profile editing guide</a> covers where to find the field. The writing is on you — but it is an afternoon's work that pays out every time someone lands on your profile for the next several years.</p>
 
-<p>Once the profile is doing its job, the next question is what to publish. Start with <a href="/blogs/what-to-post-on-linkedin-five-post-types">the five post types</a>, or take the whole system in order inside <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>.</p>
+<p>Once the profile is doing its job, the next question is what to publish. Start with <a href="/blogs/what-to-post-on-linkedin-five-post-types">the five post types</a>, or take the whole system in order inside <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 
@@ -403,7 +403,7 @@ export const LINKEDIN_POSTS = [
 
 <p>And publishing is only half of it. The other half is what you do in other people's comment sections — which is <a href="/blogs/how-to-comment-on-linkedin-to-build-authority">a skill of its own</a>. LinkedIn's own <a href="https://business.linkedin.com/marketing-solutions/linkedin-pages" target="_blank" rel="noopener noreferrer">content guidance for pages</a> is worth a skim for the formats it supports.</p>
 
-<p>If a blank page is still the problem, <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a> includes ten pre-structured post templates and a thirty-day content calendar, so the first month is already written.</p>
+<p>If a blank page is still the problem, <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a> includes ten pre-structured post templates and a thirty-day content calendar, so the first month is already written.</p>
 `.trim(),
   },
 
@@ -509,7 +509,7 @@ export const LINKEDIN_POSTS = [
 
 <p>LinkedIn's <a href="https://www.linkedin.com/help/linkedin" target="_blank" rel="noopener noreferrer">help centre</a> covers the platform mechanics; the judgement is the part that takes practice.</p>
 
-<p>Start with twenty minutes a day for two weeks and watch what happens to the reach on your own posts. The daily engagement system is built out in full — including the account list and comment templates by category — inside <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>.</p>
+<p>Start with twenty minutes a day for two weeks and watch what happens to the reach on your own posts. The daily engagement system is built out in full — including the account list and comment templates by category — inside <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 
@@ -606,7 +606,7 @@ export const LINKEDIN_POSTS = [
 
 <p>That takes months, not a campaign. It is the same argument for building relationships offline, which we made in <a href="/blogs/how-to-build-a-professional-network-mid-career">how to build a professional network mid-career</a>.</p>
 
-<p>If you want the scripts — connection notes, opening messages, and what to say when someone reaches out to you — they are in <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>. Or come and practise on people who are doing the same thing inside <a href="/community">the Circle</a>.</p>
+<p>If you want the scripts — connection notes, opening messages, and what to say when someone reaches out to you — they are in <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>. Or come and practise on people who are doing the same thing inside <a href="/community">the Circle</a>.</p>
 `.trim(),
   },
 ]

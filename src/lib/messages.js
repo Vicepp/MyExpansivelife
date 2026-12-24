@@ -32,7 +32,7 @@ export const SAMPLE_MESSAGES = [
     'Andrew Wilkins',
     'andrew@yesscompany.com',
     'Affiliate application',
-    'I run a newsletter for mid-career professionals and would love to share LinkedIn Unlocked with them. Roughly 4,000 subscribers, strong open rates.',
+    'I run a newsletter for mid-career professionals and would love to share The Professional Visibility and Growth Course with them. Roughly 4,000 subscribers, strong open rates.',
     0,
     false,
   ),

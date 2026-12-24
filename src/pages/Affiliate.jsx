@@ -22,13 +22,13 @@ export default function Affiliate() {
     <>
       <Seo
         title="Affiliate Program"
-        description="Recommend LinkedIn Unlocked to your audience and earn 20% on every enrolment that comes through your personal link."
+        description="Recommend The Professional Visibility and Growth Course to your audience and earn 20% on every enrolment that comes through your personal link."
         path="/affiliate"
       />
       <PageHero
         lead="Recommend it because you believe in it."
         accent="Get paid because it works."
-        body="This time, get paid for it. Share LinkedIn Unlocked with your audience and earn 20% on every enrolment that comes through your personal link."
+        body="This time, get paid for it. Share The Professional Visibility and Growth Course with your audience and earn 20% on every enrolment that comes through your personal link."
       />
       <TrustedBy />
       <Problem

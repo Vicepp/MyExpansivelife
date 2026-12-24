@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useRef } from 'react'
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { trackPixelPageView } from './lib/pixel'
 import Layout from './components/Layout'
 import Home from './pages/Home'
@@ -61,6 +61,12 @@ function PixelPageViews() {
   return null
 }
 
+/** A page that moved: go to its new address, keeping ?utm_… and #anchors. */
+function MovedTo({ path }) {
+  const { search, hash } = useLocation()
+  return <Navigate to={{ pathname: path, search, hash }} replace />
+}
+
 function App() {
   return (
     <>
@@ -71,7 +77,12 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/blogs" element={<Blogs />} />
           <Route path="/blogs/:slug" element={<BlogPost />} />
-          <Route path="/courses/linkedin-unlocked" element={<Course />} />
+          <Route path="/courses/professionalvisibility" element={<Course />} />
+          {/* The course was "LinkedIn Unlocked"; old links keep working. */}
+          <Route
+            path="/courses/linkedin-unlocked"
+            element={<MovedTo path="/courses/professionalvisibility" />}
+          />
           <Route
             path="/courses/investment-101"
             element={<ComingSoon title="Investment 101" />}
@@ -86,7 +97,11 @@ function App() {
         </Route>
 
         {/* Webinar landing page — standalone, without the site navigation. */}
-        <Route path="/linkedin-unlocked" element={<WebinarLanding />} />
+        <Route path="/professionalvisibility" element={<WebinarLanding />} />
+        <Route
+          path="/linkedin-unlocked"
+          element={<MovedTo path="/professionalvisibility" />}
+        />
 
         {/* LinkedIn ebook (Personal Brand Playbook) landing page — standalone too. */}
         <Route path="/linkedin-playbook" element={<PlaybookLanding />} />

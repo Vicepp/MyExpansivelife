@@ -55,8 +55,8 @@ const sample = (id, name, email, page, minutesAgo, unread, messages) => ({
 
 /** Shown before Firebase is connected, so the page is never an empty shell. */
 export const SAMPLE_CHATS = [
-  sample('c1', 'Amara Obi', 'amara.obi@gmail.com', '/courses/linkedin-unlocked', 3, true, [
-    { role: 'user', content: 'Is LinkedIn Unlocked suitable for someone in healthcare?' },
+  sample('c1', 'Amara Obi', 'amara.obi@gmail.com', '/courses/professionalvisibility', 3, true, [
+    { role: 'user', content: 'Is The Professional Visibility and Growth Course suitable for someone in healthcare?' },
     {
       role: 'assistant',
       content:

@@ -113,7 +113,7 @@ ${video('zc9V3jmUxBY', 'How to Turn LinkedIn Posts Into Business Opportunities')
 
 <h2>Start with your next post</h2>
 
-<p>Pick two tips — the first two lines and the first hour — and apply them to your next three posts. Then add the rest one at a time. If you want the full system, with templates, a content calendar and weekly feedback, that is what <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a> teaches.</p>
+<p>Pick two tips — the first two lines and the first hour — and apply them to your next three posts. Then add the rest one at a time. If you want the full system, with templates, a content calendar and weekly feedback, that is what <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a> teaches.</p>
 `.trim(),
   },
 
@@ -211,7 +211,7 @@ ${video('QrISqevTdKg', 'Sell Without Selling: How to Attract Clients on LinkedIn
 
 <h2>Your next step</h2>
 
-<p>Do steps one and two this week: define your client in one sentence, then rewrite your headline and About section for them. Everything else builds on that. If you want the complete system — with DM scripts, post templates and a simple CRM — it is all inside <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>.</p>
+<p>Do steps one and two this week: define your client in one sentence, then rewrite your headline and About section for them. Everything else builds on that. If you want the complete system — with DM scripts, post templates and a simple CRM — it is all inside <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 
@@ -312,7 +312,7 @@ ${video('KeXptv1zyIk', 'Your LinkedIn Profile Should Do More Than Look Good')}
 
 <h2>Start this week</h2>
 
-<p>Write one sentence: "I help [audience] with [problem]." Put a version of it in your headline today. Then choose your three content pillars and plan your next three posts around them. For a guided version of all seven steps — with templates and weekly feedback — join <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>, or build alongside other professionals in <a href="/community">the Circle</a>.</p>
+<p>Write one sentence: "I help [audience] with [problem]." Put a version of it in your headline today. Then choose your three content pillars and plan your next three posts around them. For a guided version of all seven steps — with templates and weekly feedback — join <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>, or build alongside other professionals in <a href="/community">the Circle</a>.</p>
 `.trim(),
   },
 
@@ -955,7 +955,7 @@ ${video('5n_exxnd8XI', 'Burnout Is Not a Badge')}
 
 <h2>What to do after the checklist</h2>
 
-<p>A strong profile is the foundation; posting is what brings people to it. Next, read <a href="/blogs/how-to-build-a-personal-brand-on-linkedin">how to build a personal brand on LinkedIn</a>. For the full system, including profile reviews and feedback, join <a href="/courses/linkedin-unlocked">LinkedIn Unlocked</a>.</p>
+<p>A strong profile is the foundation; posting is what brings people to it. Next, read <a href="/blogs/how-to-build-a-personal-brand-on-linkedin">how to build a personal brand on LinkedIn</a>. For the full system, including profile reviews and feedback, join <a href="/courses/professionalvisibility">The Professional Visibility and Growth Course</a>.</p>
 `.trim(),
   },
 

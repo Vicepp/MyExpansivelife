@@ -14,11 +14,11 @@ export const SITE_URL = 'https://www.myexpansivelife.com'
  */
 export const COMMUNITY_URL = 'https://community.myexpansivelife.com/c/join-the-community-957bfc'
 
-/* Enrolment for the LinkedIn Unlocked course, inside the Circle community. */
+/* Enrolment for The Professional Visibility and Growth Course, inside the Circle community. */
 export const COURSE_URL = 'https://community.myexpansivelife.com/c/linkedinunlocked'
 
 /* The free webinar's registration page (ClickMeeting form) on this site. */
-export const WEBINAR_PATH = '/linkedin-unlocked'
+export const WEBINAR_PATH = '/professionalvisibility'
 
 /* "Let's talk" / done-for-you enquiries: a 30-minute call with the team. */
 export const BOOKING_URL = 'https://calendly.com/pheenyxcapital/30min'

@@ -25,7 +25,7 @@ export default function ComingSoon({ title }) {
           course or read the latest writing.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-          <Button variant="solid" to="/courses/linkedin-unlocked">
+          <Button variant="solid" to="/courses/professionalvisibility">
             Explore Course
           </Button>
           <Button variant="outline" to="/blogs">

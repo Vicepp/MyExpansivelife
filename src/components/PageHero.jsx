@@ -44,7 +44,7 @@ export default function PageHero({
                   Join Our Community
                 </Button>
                 {courseCta && (
-                  <Button variant="outline" to="/courses/linkedin-unlocked">
+                  <Button variant="outline" to="/courses/professionalvisibility">
                     Explore Course
                   </Button>
                 )}

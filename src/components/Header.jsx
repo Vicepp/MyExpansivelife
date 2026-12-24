@@ -5,14 +5,14 @@ import { COMMUNITY_URL } from '../lib/links'
 import logo from '../assets/design/logo.svg'
 
 export const COURSES = [
-  { label: 'Linkedin Unlocked', to: '/courses/linkedin-unlocked' },
+  { label: 'The Professional Visibility and Growth Course', to: '/courses/professionalvisibility' },
   { label: 'Investment 101', to: '/courses/investment-101', soon: true },
   { label: 'Personal Branding', to: '/courses/personal-branding', soon: true },
 ]
 
 const NAV = [
   { label: 'Community', to: '/community' },
-  { label: 'Courses', to: '/courses/linkedin-unlocked', menu: COURSES },
+  { label: 'Courses', to: '/courses/professionalvisibility', menu: COURSES },
   { label: 'Affiliate', to: '/affiliate' },
   { label: 'Blogs', to: '/blogs' },
 ]

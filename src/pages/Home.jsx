@@ -38,7 +38,7 @@ export default function Home() {
         title="Turn Your LinkedIn Into an Opportunity Magnet"
         body="Learn how to position your expertise, tell stories that build trust, and create content that attracts the right opportunities, without pretending to be an influencer."
         ctaLabel="Join the next cohort"
-        ctaTo="/courses/linkedin-unlocked"
+        ctaTo="/courses/professionalvisibility"
       />
       <Testimonials />
       <Newsletter />

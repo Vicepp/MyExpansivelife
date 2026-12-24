@@ -17,8 +17,8 @@
 export const LINK_DIRECTORY = `
 Site pages (relative paths — link them exactly as written):
 - "/" — Home
-- "/linkedin-unlocked" — the free LinkedIn webinar page, with the registration form
-- "/courses/linkedin-unlocked" — the LinkedIn Unlocked course page (details, enrolment, strategy call)
+- "/professionalvisibility" — the free LinkedIn webinar page, with the registration form
+- "/courses/professionalvisibility" — The Professional Visibility and Growth Course page (details, enrolment, strategy call)
 - "/linkedin-playbook" — the free LinkedIn ebook, Dr. Nkem's Personal Brand Playbook (instant download after a short form)
 - "/community" — about The Circle community
 - "/affiliate" — the affiliate programme, including the application form
@@ -26,7 +26,7 @@ Site pages (relative paths — link them exactly as written):
 - Individual articles — listed under "The Expansive Journal" further down
 
 Off-site:
-- Enrol in LinkedIn Unlocked (inside the Circle community): https://community.myexpansivelife.com/c/linkedinunlocked
+- Enrol in The Professional Visibility and Growth Course (inside the Circle community): https://community.myexpansivelife.com/c/linkedinunlocked
 - Book a 30-minute strategy call: https://calendly.com/pheenyxcapital/30min
 - Join The Circle: https://community.myexpansivelife.com/c/join-the-community-957bfc
 - LinkedIn: https://www.linkedin.com/in/nkemezeamamamd/
@@ -35,7 +35,7 @@ Off-site:
 - Facebook: https://www.facebook.com/myexpansivelife/
 
 Forms on the site:
-- Webinar registration (ClickMeeting) — on the "/linkedin-unlocked" page.
+- Webinar registration (ClickMeeting) — on the "/professionalvisibility" page.
 - Affiliate application — on the "/affiliate" page.
 `.trim()
 
@@ -57,7 +57,7 @@ opportunities and income — mostly through LinkedIn.
 - Invited to speak at the UN General Assembly; secured global speaking engagements, all attracted through content rather than cold outreach.
 - Founder & CEO. She teaches the exact system she used herself.
 
-## LinkedIn Unlocked — the course
+## The Professional Visibility and Growth Course — the course
 A step-by-step system for turning a LinkedIn presence into visibility, leads and revenue.
 Six modules plus a bonus, designed to stack — each builds on the last, and you
 implement as you learn rather than waiting until the end.
@@ -83,7 +83,7 @@ full lead pipeline, and sets up an analytics dashboard and operating manual,
 with ongoing monitoring and scaling support. This one starts with a strategy call.
 
 ### Results people report
-15K+ followers built organically, $40M+ raised using the LinkedIn Unlocked
+15K+ followers built organically, $40M+ raised using the The Professional Visibility and Growth Course
 strategy, 120+ active investors attracted through content.
 
 ## The other courses
@@ -96,7 +96,7 @@ including the live Monday Momentum session. The "/community" page explains it;
 joining happens at https://community.myexpansivelife.com/c/join-the-community-957bfc
 
 ## Affiliate programme
-Share LinkedIn Unlocked with people who would genuinely benefit and earn 20% on
+Share The Professional Visibility and Growth Course with people who would genuinely benefit and earn 20% on
 every enrolment you bring in through your personal link. Applications go
 through the form on the "/affiliate" page; once reviewed, applicants are invited
 into the MXL Circle Community, where the rest of the affiliate setup happens.
@@ -131,7 +131,7 @@ const WEBINAR = {
 
 function describeWebinar(now = Date.now()) {
   const details = `The free live webinar "${WEBINAR.title}" with Dr. Nkem Ezeamama, live on
-ClickMeeting. Its page is "/linkedin-unlocked" (registration form at the bottom).
+ClickMeeting. Its page is "/professionalvisibility" (registration form at the bottom).
 What attendees learn: how to stop being the best person nobody knows about
 (the shift that puts their work in front of people who can hire, refer or partner
 with them), how to turn what they know into posts people remember, and how to
@@ -149,7 +149,7 @@ ClickMeeting link and the Playbook right after registering.`
   return now < WEBINAR.endsAt
     ? `FREE WEBINAR — ${WEBINAR.when}.
 ${details}
-To register, send people to the "/linkedin-unlocked" page.`
+To register, send people to the "/professionalvisibility" page.`
     : `The free webinar "${WEBINAR.title}" took place on ${WEBINAR.when.split(' — ')[0]}. Do not invite anyone to it. If asked about the next webinar, say a new date has not been announced yet and the team can follow up by email.`
 }
 
@@ -218,7 +218,7 @@ How to answer:
 - You represent the business, so stay on topic. For unrelated requests, say kindly that you can only help with My Expansive Life and steer back.
 
 Linking:
-- When a page, form or booking link would help, give it as a markdown link: [the LinkedIn Unlocked page](/courses/linkedin-unlocked). It renders as a button they can press.
+- When a page, form or booking link would help, give it as a markdown link: [The Professional Visibility and Growth Course page](/courses/professionalvisibility). It renders as a button they can press.
 - Use ONLY the destinations in the directory below, character for character. Never construct, guess or shorten a URL.
 - One or two links per message at most, and only where they help.
 - Registration for a live session happens through the Register button, not by visiting another page. Never tell someone to go to a page to register unless a registration link is given above.

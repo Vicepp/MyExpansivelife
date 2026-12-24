@@ -41,7 +41,7 @@ const CREDENTIALS = [
 
 const PROOF_STATS = [
   { value: '15K+', label: 'High-value followers built organically' },
-  { value: '$40M+', label: 'Capital raised using the LinkedIn Unlocked strategy' },
+  { value: '$40M+', label: 'Capital raised using the Professional Visibility and Growth strategy' },
   { value: '150+', label: 'Active investors attracted through content' },
 ]
 
@@ -54,15 +54,15 @@ export default function Course() {
   return (
     <>
       <Seo
-        title="LinkedIn Unlocked"
+        title="The Professional Visibility and Growth Course"
         description="Position your expertise, tell stories that build trust, and create content that attracts the right opportunities — without pretending to be an influencer."
-        path="/courses/linkedin-unlocked"
+        path="/courses/professionalvisibility"
       />
       <CourseHero />
 
       <CardMarquee
         eyebrow="What changes for you"
-        title="Four things LinkedIn Unlocked delivers."
+        title="Four things The Professional Visibility and Growth Course delivers."
         items={CHANGES}
         ctaLabel="Join the Free Webinar"
         ctaTo={WEBINAR_PATH}
@@ -70,9 +70,9 @@ export default function Course() {
 
       <SageFeature
         title="The algorithm isn’t against you. You just haven’t been given the system."
-        body="Most professionals post into the void because nobody handed them a repeatable method. LinkedIn Unlocked is that method: positioning, profile, content, conversations and follow-up, in the order they actually work."
+        body="Most professionals post into the void because nobody handed them a repeatable method. The Professional Visibility and Growth Course is that method: positioning, profile, content, conversations and follow-up, in the order they actually work."
         videoUrl="https://www.youtube.com/watch?v=8znehZDXdaY"
-        videoTitle="LinkedIn Unlocked — course introduction"
+        videoTitle="The Professional Visibility and Growth Course — course introduction"
         videoCaption="Start here: a short introduction to how the course works."
       />
 

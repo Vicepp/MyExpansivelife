@@ -31,15 +31,15 @@ const NAV = [
 export default function WebinarLanding() {
   useEffect(() => {
     window.scrollTo(0, 0)
-    trackPageView('/linkedin-unlocked')
+    trackPageView('/professionalvisibility')
   }, [])
 
   return (
     <>
       <Seo
-        title="The Step-by-Step System to Building a Profitable Brand in 2027 | LinkedIn Unlocked"
+        title="The Step-by-Step System to Building a Profitable Brand in 2027"
         description="Free live webinar with Dr. Nkem Ezeamama on Thursday, December 17, 2026 at 6 PM CT, 7 PM ET, 4 PM PT. Learn the step by step system to build a profitable brand in 2027."
-        path="/linkedin-unlocked"
+        path="/professionalvisibility"
       />
 
       <header className="bg-cream">
@@ -48,7 +48,7 @@ export default function WebinarLanding() {
             <img src={logo} alt="My Expansive Life" className="h-11 w-auto lg:h-12" />
             <span className="hidden h-8 w-px bg-gold/30 sm:block" />
             <span className="hidden flex-col leading-tight sm:flex">
-              <span className="font-display text-[17px] text-forest">LinkedIn Unlocked</span>
+              <span className="font-display text-[17px] text-forest">The Professional Visibility and Growth Course</span>
               <span className="text-[10.5px] tracking-[0.16em] text-ink/60">BY DR. NKEM</span>
             </span>
           </Link>

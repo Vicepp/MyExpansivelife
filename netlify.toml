@@ -31,6 +31,21 @@
 
 # Client-side routing: every path must serve index.html so /blogs, /admin and
 # the rest resolve on a direct hit or refresh instead of 404ing.
+#
+# The course was renamed from "LinkedIn Unlocked": its old addresses move for
+# good (query strings such as UTM tags carry over). Listed before the fallback.
+[[redirects]]
+  from = "/courses/linkedin-unlocked"
+  to = "/courses/professionalvisibility"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/linkedin-unlocked"
+  to = "/professionalvisibility"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

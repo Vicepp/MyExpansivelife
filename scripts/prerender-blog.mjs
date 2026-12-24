@@ -275,14 +275,14 @@ const STATIC_PAGES = [
       'The private membership where ambitious professionals stop building alone: clarity, visibility, financial confidence and a network that shows up.',
   },
   {
-    path: '/courses/linkedin-unlocked',
-    title: 'LinkedIn Unlocked',
+    path: '/courses/professionalvisibility',
+    title: 'The Professional Visibility and Growth Course',
     description:
       'Position your expertise, tell stories that build trust, and create content that attracts the right opportunities — without pretending to be an influencer.',
   },
   {
-    path: '/linkedin-unlocked',
-    title: 'The Step-by-Step System to Building a Profitable Brand in 2027 | LinkedIn Unlocked',
+    path: '/professionalvisibility',
+    title: 'The Step-by-Step System to Building a Profitable Brand in 2027',
     description:
       'Free live webinar with Dr. Nkem Ezeamama on Thursday, December 17, 2026 at 6 PM CT, 7 PM ET, 4 PM PT. Learn the step by step system to build a profitable brand in 2027.',
   },
@@ -296,15 +296,15 @@ const STATIC_PAGES = [
     path: '/affiliate',
     title: 'Affiliate Program',
     description:
-      'Recommend LinkedIn Unlocked to your audience and earn 20% on every enrolment that comes through your personal link.',
+      'Recommend The Professional Visibility and Growth Course to your audience and earn 20% on every enrolment that comes through your personal link.',
   },
 ]
 
 const SITE_LINKS = [
   ['/', 'Home'],
   ['/community', 'The Circle Community'],
-  ['/courses/linkedin-unlocked', 'LinkedIn Unlocked course'],
-  ['/linkedin-unlocked', 'Free LinkedIn webinar'],
+  ['/courses/professionalvisibility', 'The Professional Visibility and Growth Course'],
+  ['/professionalvisibility', 'Free LinkedIn webinar'],
   ['/linkedin-playbook', 'Free LinkedIn Personal Brand Playbook'],
   ['/blogs', 'The Expansive Journal'],
   ['/affiliate', 'Affiliate Program'],

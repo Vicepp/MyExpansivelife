@@ -9,6 +9,7 @@ import logo from '../assets/design/logo.svg'
 import logoMark from '../assets/design/logo-mark.png'
 import logoLight from '../assets/design/logo-light.png'
 import playbookPreview from '../assets/design/playbook-preview.jpg'
+import PlaybookCover from '../components/PlaybookCover'
 import playbookBanner from '../assets/design/playbook-banner.jpg'
 import authorPhoto from '../assets/design/playbook-author.jpg'
 
@@ -56,7 +57,7 @@ function Hero() {
             </h1>
             <p className="mt-6 max-w-[520px] text-[16px] leading-relaxed text-ink/75">
               The Personal Brand Playbook is the same system Dr. Nkem Ezeamama teaches
-              inside LinkedIn Unlocked. It was written for people with full careers who
+              inside The Professional Visibility and Growth Course. It was written for people with full careers who
               want their work noticed by the right rooms, and it fits around a busy
               calendar.
             </p>
@@ -72,13 +73,7 @@ function Hero() {
             <span className="block rotate-[-4deg] font-script text-[44px] leading-none text-gold">
               Free to download
             </span>
-            <img
-              src={playbookPreview}
-              alt="LinkedIn Unlocked: Your Personal Brand Playbook by Dr. Nkem Ezeamama, shown on a tablet"
-              width="1400"
-              height="777"
-              className="mt-5 w-full rounded-3xl shadow-[0_30px_60px_-20px_rgb(24_55_52/0.35)]"
-            />
+            <PlaybookCover className="mt-8" />
           </Reveal>
         </div>
       </Wide>
@@ -263,8 +258,8 @@ function Author() {
                 Dr. Nkem is a physician who went on to build a million dollar business,
                 and LinkedIn played a real part in how she did it. She is the founder of
                 Pheenyx Capital and My Expansive Life, and the instructor behind{' '}
-                <Link to="/courses/linkedin-unlocked" className="text-brown underline underline-offset-4">
-                  LinkedIn Unlocked
+                <Link to="/courses/professionalvisibility" className="text-brown underline underline-offset-4">
+                  The Professional Visibility and Growth Course
                 </Link>
                 .
               </p>
@@ -336,8 +331,8 @@ const FAQ = [
     'The daily rhythm is built around 90 minutes. The workbook exercises can be done at whatever pace suits your week.',
   ],
   [
-    'How is this different from LinkedIn Unlocked?',
-    'The playbook gives you the system to follow on your own. LinkedIn Unlocked is the full course, where Dr. Nkem walks through each part in depth with a cohort of members.',
+    'How is this different from The Professional Visibility and Growth Course?',
+    'The playbook gives you the system to follow on your own. The Professional Visibility and Growth Course is the full course, where Dr. Nkem walks through each part in depth with a cohort of members.',
   ],
 ]
 
