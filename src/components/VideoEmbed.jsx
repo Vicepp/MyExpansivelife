@@ -5,7 +5,7 @@
  * iframe once someone presses play. Keeps the page fast and avoids YouTube
  * cookies for visitors who never watch.
  */
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 
 /** Accepts a watch URL, youtu.be link, Shorts link, or a bare id. */
 export function youtubeId(input = '') {
@@ -21,8 +21,9 @@ export function youtubeId(input = '') {
  * `vertical` is for Shorts: a 9:16 frame and YouTube's portrait poster.
  * `label` is an optional pill under the play button.
  * `autoplay` skips the poster and starts the video as the page loads. Browsers
- * only allow that muted, so it starts silent and loops; viewers unmute with
- * YouTube's own speaker button.
+ * only allow that muted (sound needs a click or tap first), so it starts
+ * silent and loops, with a "Tap for sound" button that unmutes it and
+ * restarts it from the top through YouTube's player API.
  */
 export default function VideoEmbed({
   url,
@@ -33,13 +34,33 @@ export default function VideoEmbed({
   autoplay = false,
 }) {
   const [playing, setPlaying] = useState(autoplay)
+  const [muted, setMuted] = useState(autoplay)
+  const frame = useRef(null)
   const id = youtubeId(url)
 
   if (!id) return null
 
   const params = autoplay
-    ? `autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0`
+    ? `autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0&enablejsapi=1`
     : 'autoplay=1&rel=0'
+
+  /* YouTube's iframe API accepts commands as postMessage JSON. */
+  function command(func, args = []) {
+    frame.current?.contentWindow?.postMessage(
+      JSON.stringify({ event: 'command', func, args }),
+      '*',
+    )
+  }
+
+  function turnSoundOn() {
+    // Register as a listener first; some player builds ignore commands until then.
+    frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1 }), '*')
+    command('seekTo', [0, true])
+    command('unMute')
+    command('setVolume', [100])
+    command('playVideo')
+    setMuted(false)
+  }
 
   return (
     <div
@@ -48,13 +69,32 @@ export default function VideoEmbed({
       } ${className}`}
     >
       {playing ? (
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${id}?${params}`}
-          title={title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          className="absolute inset-0 size-full border-0"
-        />
+        <>
+          <iframe
+            ref={frame}
+            src={`https://www.youtube-nocookie.com/embed/${id}?${params}`}
+            title={title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            className="absolute inset-0 size-full border-0"
+          />
+          {autoplay && muted && (
+            <button
+              type="button"
+              onClick={turnSoundOn}
+              aria-label={`Turn on sound: ${title}`}
+              className="group absolute inset-0 grid size-full place-items-center bg-ink/10"
+            >
+              <span className="flex items-center gap-2.5 rounded-full bg-brown px-6 py-3.5 text-[16px] font-semibold text-cream shadow-[0_0_0_10px_rgb(255_255_255/0.25)] transition-transform duration-300 group-hover:scale-105">
+                <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M11 5 6 9H2v6h4l5 4V5z" />
+                  <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" />
+                </svg>
+                Tap for sound
+              </span>
+            </button>
+          )}
+        </>
       ) : (
         <button
           type="button"
