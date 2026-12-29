@@ -20,12 +20,26 @@ export function youtubeId(input = '') {
 /**
  * `vertical` is for Shorts: a 9:16 frame and YouTube's portrait poster.
  * `label` is an optional pill under the play button.
+ * `autoplay` skips the poster and starts the video as the page loads. Browsers
+ * only allow that muted, so it starts silent and loops; viewers unmute with
+ * YouTube's own speaker button.
  */
-export default function VideoEmbed({ url, title = 'Video', className = '', vertical = false, label }) {
-  const [playing, setPlaying] = useState(false)
+export default function VideoEmbed({
+  url,
+  title = 'Video',
+  className = '',
+  vertical = false,
+  label,
+  autoplay = false,
+}) {
+  const [playing, setPlaying] = useState(autoplay)
   const id = youtubeId(url)
 
   if (!id) return null
+
+  const params = autoplay
+    ? `autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0`
+    : 'autoplay=1&rel=0'
 
   return (
     <div
@@ -35,7 +49,7 @@ export default function VideoEmbed({ url, title = 'Video', className = '', verti
     >
       {playing ? (
         <iframe
-          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+          src={`https://www.youtube-nocookie.com/embed/${id}?${params}`}
           title={title}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen

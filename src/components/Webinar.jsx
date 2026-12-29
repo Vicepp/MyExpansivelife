@@ -176,7 +176,7 @@ export function WebinarHero() {
               url={WEBINAR.video}
               title={WEBINAR.videoTitle}
               vertical
-              label="Watch the invitation"
+              autoplay
               className="rounded-3xl! bg-forest! shadow-[0_30px_60px_-20px_rgb(24_55_52/0.4)]"
             />
             <div className="absolute -left-2 bottom-0 flex items-center gap-3.5 rounded-2xl bg-cream-card px-5 py-4 shadow-[0_18px_40px_-12px_rgb(24_55_52/0.25)] ring-1 ring-gold/15 sm:-left-5">
