@@ -7,6 +7,7 @@ import logoLight from '../assets/design/logo-light.png'
 import familiarPhoto from '../assets/design/webinar-familiar.jpg'
 import PlaybookCover from './PlaybookCover'
 import VideoEmbed from './VideoEmbed'
+import { VideoTestimonialGrid } from './VideoTestimonials'
 import { LeadFormModal } from './LeadForm'
 
 /**
@@ -411,19 +412,6 @@ export function WebinarAbout() {
 
 /* --- testimonials --------------------------------------------------------- */
 
-const QUOTES = [
-  {
-    name: 'Moses K. Ajayi, MBA, FACHE',
-    role: 'Healthcare Executive',
-    body: 'In a week, I posted six posts, received over 7,000 impressions, and even got a couple of direct messages for future engagements.',
-  },
-  {
-    name: 'Jovi Stevenson',
-    role: 'Founder, BestView',
-    body: 'Thanks to Nkem Ezeamama, MD, I began to understand that visibility wasn’t just about posting. It was about letting people see the person behind the business.',
-  },
-]
-
 export function WebinarTestimonials() {
   return (
     <section className="bg-cream pb-20 lg:pb-24">
@@ -436,38 +424,7 @@ export function WebinarTestimonials() {
             What professionals are saying
           </h2>
         </Reveal>
-        <div className="mt-12 grid gap-5 md:grid-cols-2">
-          {QUOTES.map((q, i) => (
-            <Reveal
-              key={q.name}
-              delay={i * 90}
-              as="figure"
-              className="flex flex-col justify-between gap-8 rounded-3xl bg-cream-card p-8 ring-1 ring-gold/15 lg:p-10"
-            >
-              <blockquote>
-                <span aria-hidden="true" className="block h-8 font-display text-[72px] leading-[0.8] text-brown">
-                  “
-                </span>
-                <p className="mt-3 font-display text-[20px] leading-[1.45] text-forest lg:text-[22px]">
-                  {q.body}
-                </p>
-              </blockquote>
-              <figcaption className="flex items-center gap-3.5 border-t border-gold/15 pt-6">
-                <span className="grid size-12 place-items-center rounded-full bg-sage-tint text-[14px] font-semibold text-forest">
-                  {q.name
-                    .split(' ')
-                    .slice(0, 2)
-                    .map((p) => p[0])
-                    .join('')}
-                </span>
-                <span className="flex flex-col">
-                  <strong className="text-[15px] font-semibold text-forest">{q.name}</strong>
-                  <span className="text-[13.5px] text-ink/65">{q.role}</span>
-                </span>
-              </figcaption>
-            </Reveal>
-          ))}
-        </div>
+        <VideoTestimonialGrid className="mt-12" />
       </Wide>
     </section>
   )

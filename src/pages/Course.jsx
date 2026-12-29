@@ -8,7 +8,7 @@ import Process from '../components/Process'
 import UpcomingEvents from '../components/UpcomingEvents'
 import ThreeWays, { COURSE_WAYS } from '../components/ThreeWays'
 import GrowthBanner from '../components/GrowthBanner'
-import Testimonials from '../components/Testimonials'
+import VideoTestimonials from '../components/VideoTestimonials'
 import Blog from '../components/Blog'
 import { WEBINAR_PATH } from '../lib/links'
 import { WebinarPlaybook } from '../components/Webinar'
@@ -124,7 +124,7 @@ export default function Course() {
       {/* The webinar itself, with its countdown, sits at the decision point. */}
       <UpcomingEvents />
 
-      <Testimonials />
+      <VideoTestimonials />
 
       <Blog />
     </>
