@@ -16,8 +16,8 @@ import { trackPageView } from '../lib/track'
 import logo from '../assets/design/logo.svg'
 
 /*
- * Standalone landing page for the free webinar, "The Step-by-Step System to
- * Building a Profitable Brand in 2027." Routed outside the site Layout so it
+ * Standalone landing page for the free webinar, "The January Jumpstart: Get Seen,
+ * Get Leads, Get Paid." Routed outside the site Layout so it
  * carries no site navigation, event bar or chat — one page, one ask: every
  * button leads to #register.
  */
@@ -37,8 +37,8 @@ export default function WebinarLanding() {
   return (
     <>
       <Seo
-        title="The Step-by-Step System to Building a Profitable Brand in 2027"
-        description="Free live webinar with Dr. Nkem Ezeamama on Thursday, December 17, 2026 at 6 PM CT, 7 PM ET, 4 PM PT. Learn the step by step system to build a profitable brand in 2027."
+        title="The January Jumpstart: Get Seen, Get Leads, Get Paid"
+        description="Free live webinar with Dr. Nkem Ezeamama on Thursday, January 21, 2027 at 6 PM CT, 7 PM ET, 4 PM PT. Learn how to get seen, get leads and get paid in 2027."
         path="/professionalvisibility"
       />
 

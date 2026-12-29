@@ -282,9 +282,9 @@ const STATIC_PAGES = [
   },
   {
     path: '/professionalvisibility',
-    title: 'The Step-by-Step System to Building a Profitable Brand in 2027',
+    title: 'The January Jumpstart: Get Seen, Get Leads, Get Paid',
     description:
-      'Free live webinar with Dr. Nkem Ezeamama on Thursday, December 17, 2026 at 6 PM CT, 7 PM ET, 4 PM PT. Learn the step by step system to build a profitable brand in 2027.',
+      'Free live webinar with Dr. Nkem Ezeamama on Thursday, January 21, 2027 at 6 PM CT, 7 PM ET, 4 PM PT. Learn how to get seen, get leads and get paid in 2027.',
   },
   {
     path: '/linkedin-playbook',

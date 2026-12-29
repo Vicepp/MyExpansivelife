@@ -7,17 +7,21 @@
  */
 import { useState } from 'react'
 
-/** Accepts a watch URL, youtu.be link, or a bare id. */
+/** Accepts a watch URL, youtu.be link, Shorts link, or a bare id. */
 export function youtubeId(input = '') {
   const value = String(input).trim()
   if (/^[\w-]{11}$/.test(value)) return value
   const match = value.match(
-    /(?:youtube\.com\/(?:watch\?v=|embed\/|live\/)|youtu\.be\/)([\w-]{11})/,
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|live\/|shorts\/)|youtu\.be\/)([\w-]{11})/,
   )
   return match?.[1] ?? ''
 }
 
-export default function VideoEmbed({ url, title = 'Video', className = '' }) {
+/**
+ * `vertical` is for Shorts: a 9:16 frame and YouTube's portrait poster.
+ * `label` is an optional pill under the play button.
+ */
+export default function VideoEmbed({ url, title = 'Video', className = '', vertical = false, label }) {
   const [playing, setPlaying] = useState(false)
   const id = youtubeId(url)
 
@@ -25,7 +29,9 @@ export default function VideoEmbed({ url, title = 'Video', className = '' }) {
 
   return (
     <div
-      className={`relative aspect-video w-full overflow-hidden rounded-2xl bg-ink/90 ${className}`}
+      className={`relative w-full overflow-hidden rounded-2xl bg-ink/90 ${
+        vertical ? 'aspect-[9/16]' : 'aspect-video'
+      } ${className}`}
     >
       {playing ? (
         <iframe
@@ -43,7 +49,7 @@ export default function VideoEmbed({ url, title = 'Video', className = '' }) {
           className="group absolute inset-0 size-full"
         >
           <img
-            src={`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`}
+            src={`https://i.ytimg.com/vi/${id}/${vertical ? 'oardefault' : 'maxresdefault'}.jpg`}
             alt=""
             loading="lazy"
             onError={(e) => {
@@ -58,6 +64,11 @@ export default function VideoEmbed({ url, title = 'Video', className = '' }) {
               <path d="M8 5v14l11-7L8 5Z" />
             </svg>
           </span>
+          {label && (
+            <span className="absolute left-1/2 top-[calc(50%+56px)] -translate-x-1/2 whitespace-nowrap rounded-full bg-forest/80 px-4 py-2 text-[15px] font-semibold text-cream lg:top-[calc(50%+64px)]">
+              {label}
+            </span>
+          )}
         </button>
       )}
     </div>

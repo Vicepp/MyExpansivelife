@@ -71,7 +71,7 @@ const header = `# My Expansive Life
 
 - [Home](${SITE_URL}/): what My Expansive Life is and the six areas it covers (career and identity, brand and visibility, entrepreneurship, wealth and ownership, sustainable growth, community).
 - [The Professional Visibility and Growth Course](${SITE_URL}/courses/professionalvisibility): a step-by-step system for turning a LinkedIn presence into visibility, leads and revenue — six modules plus an AI toolkit; cohort or done-with-you.
-- [Free LinkedIn webinar](${SITE_URL}/professionalvisibility): "The Step-by-Step System to Building a Profitable Brand in 2027.", live with Dr. Nkem on Thursday, December 17, 2026; registration includes the free Personal Brand Playbook.
+- [Free LinkedIn webinar](${SITE_URL}/professionalvisibility): "The January Jumpstart: Get Seen, Get Leads, Get Paid", live with Dr. Nkem on Thursday, January 21, 2027; registration includes the free Personal Brand Playbook.
 - [Free LinkedIn Personal Brand Playbook](${SITE_URL}/linkedin-playbook): Dr. Nkem's free ebook — Five Shifts That Quietly Change Your LinkedIn, the Five Post Rotation, the 90 Minute Daily Rhythm and a hands-on workbook; instant download after a short form.
 - [The Circle community](${SITE_URL}/community): the private membership for learning, connection and weekly accountability, including the live Monday Momentum sessions.
 - [Affiliate programme](${SITE_URL}/affiliate): earn 20% on every Professional Visibility and Growth Course enrolment you refer.

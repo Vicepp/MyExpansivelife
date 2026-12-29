@@ -47,10 +47,12 @@ function Portrait({ className = '', alt = 'Dr. Nkem Ezeamama' }) {
   )
 }
 const WEBINAR = {
-  video: 'https://www.youtube.com/watch?v=zc9V3jmUxBY',
-  videoTitle: 'How to Turn LinkedIn Posts Into Business Opportunities',
-  title: 'The Step-by-Step System to Building a Profitable Brand in 2027.',
-  date: 'Thursday, December 17, 2026',
+  // The standing invitation: one Short reused for every webinar, so a new
+  // video isn't needed each time. It is vertical, so the hero shows it 9:16.
+  video: 'https://www.youtube.com/shorts/0asFYMW0keU',
+  videoTitle: 'The Truth About How I Built a $153M Portfolio',
+  title: 'The January Jumpstart: Get Seen, Get Leads, Get Paid',
+  date: 'Thursday, January 21, 2027',
   times: '6 PM CT | 7 PM ET | 4 PM PT',
 }
 
@@ -118,7 +120,7 @@ export function WebinarHero() {
   return (
     <section className="bg-cream pb-12 pt-6 lg:pb-16">
       <Wide>
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,560px)]">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)]">
           <div>
             <Reveal>
               <span className="inline-flex items-center gap-2.5 rounded-full border border-gold/40 px-4 py-2 text-[11.5px] font-semibold uppercase tracking-[0.18em] text-forest">
@@ -131,19 +133,19 @@ export function WebinarHero() {
               delay={90}
               className="mt-6 font-display text-[38px] leading-display text-forest sm:text-[48px] lg:text-[60px]"
               segments={[
-                { text: 'The Step-by-Step System to Building' },
-                { text: 'a Profitable Brand in 2027', className: 'text-brown' },
+                { text: 'The January Jumpstart:' },
+                { text: 'Get Seen, Get Leads, Get Paid', className: 'text-brown' },
               ]}
             />
             <Reveal delay={180}>
               <p className="mt-6 max-w-[540px] text-[18px] font-semibold leading-snug text-forest">
-                Your expertise is already valuable. Next year, let it pay you.
+                Start 2027 with a plan that turns your expertise into income.
               </p>
               <p className="mt-3 max-w-[520px] text-[15px] leading-relaxed text-ink/75">
-                Most professionals have the skills to build a profitable brand. What
-                they’re missing is a clear plan. Join me live as I walk you through each
-                step, from knowing what to be known for to turning your visibility into
-                real income in 2027.
+                Most professionals start the year with big goals and no system to reach
+                them. Join me live and I’ll walk you through how to get seen by the right
+                people, turn that attention into real leads, and turn those leads into
+                paid work, starting this January.
               </p>
             </Reveal>
             <Reveal delay={270}>
@@ -164,8 +166,8 @@ export function WebinarHero() {
           </div>
 
           {/* y={0}: the wrapper holds absolutely-positioned notes. */}
-          <Reveal y={0} delay={200} className="relative mx-auto w-full max-w-[560px] pt-16 pb-12">
-            <span className="absolute right-0 top-0 z-10 rotate-[-6deg] text-right font-script text-[46px] leading-[0.9] text-brown">
+          <Reveal y={0} delay={200} className="relative mx-auto w-full max-w-[380px] pt-20 pb-12">
+            <span className="absolute -right-1.5 top-0 z-10 rotate-[-6deg] text-right font-script text-[50px] leading-[0.9] text-brown">
               Join me live,
               <br />
               Dr. Nkem
@@ -173,7 +175,9 @@ export function WebinarHero() {
             <VideoEmbed
               url={WEBINAR.video}
               title={WEBINAR.videoTitle}
-              className="rounded-[28px]! shadow-[0_30px_60px_-20px_rgb(24_55_52/0.4)]"
+              vertical
+              label="Watch the invitation"
+              className="rounded-3xl! bg-forest! shadow-[0_30px_60px_-20px_rgb(24_55_52/0.4)]"
             />
             <div className="absolute -left-2 bottom-0 flex items-center gap-3.5 rounded-2xl bg-cream-card px-5 py-4 shadow-[0_18px_40px_-12px_rgb(24_55_52/0.25)] ring-1 ring-gold/15 sm:-left-5">
               <span className="grid size-11 place-items-center rounded-full bg-forest font-display text-[18px] text-cream">
@@ -233,8 +237,8 @@ export function WebinarStats() {
 
 const LESSONS = [
   {
-    title: 'Decide what you want to be paid for',
-    body: 'Pick the one problem you want your name tied to, so the right clients, partners and employers know exactly when to call you.',
+    title: 'Get seen by the right people',
+    body: 'Position your profile and your expertise so the clients, partners and decision makers you want actually notice you, not just more people.',
     icon: (
       <>
         <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
@@ -243,8 +247,8 @@ const LESSONS = [
     ),
   },
   {
-    title: 'Build trust before the first conversation',
-    body: 'Shape your profile and content so they prove your value at a glance and earn credibility while you’re busy doing your real work.',
+    title: 'Turn attention into real leads',
+    body: 'Use simple posts and genuine conversations that move people from reading your content to reaching out to work with you.',
     icon: (
       <>
         <path d="M4 20h4L19 9l-4-4L4 16v4z" />
@@ -253,8 +257,8 @@ const LESSONS = [
     ),
   },
   {
-    title: 'Turn your visibility into income',
-    body: 'Map out exactly how your brand will bring in clients, partnerships and paid opportunities in 2027, one step at a time.',
+    title: 'Turn those leads into paid work',
+    body: 'Learn how to follow up, make the right offer and close, so your visibility finally shows up in your income.',
     icon: <path d="M4 20V14M10 20V9M16 20V4M2 20h20" />,
   },
 ]
@@ -396,7 +400,7 @@ export function WebinarAbout() {
               <p>And one post I shared eventually led to a six figure partnership.</p>
             </div>
             <p className="mt-7 border-l-2 border-gold pl-5 font-display text-[22px] leading-snug text-forest lg:text-[26px]">
-              That’s the story I’ll share with you live.
+              Now I’ll show you the system I use to get seen, get leads and get paid.
             </p>
           </Reveal>
         </div>
@@ -590,12 +594,12 @@ export function WebinarPlaybook({ variant = 'bonus' }) {
 
 /**
  * ClickMeeting's registration page for this webinar. Their embed snippet
- * (embed_conference.html?r=18245298510436685) only injects this iframe at a
+ * (embed_conference.html?r=18245298510522966) only injects this iframe at a
  * fixed 1024x768 and forces overflow-x on <body>, so the iframe is rendered
  * directly instead, sized to the card.
  */
 const CLICKMEETING_URL =
-  'https://pheenyxcapital.clickmeeting.com/499651266?popup=off&lang=en&xlang=en'
+  'https://pheenyxcapital.clickmeeting.com/496149361?popup=off&lang=en&xlang=en'
 
 export function WebinarRegister() {
   return (
@@ -605,11 +609,12 @@ export function WebinarRegister() {
           {/* Sticky so the pitch stays beside the long form while it scrolls. */}
           <Reveal className="lg:sticky lg:top-28">
             <h2 className="font-display text-[34px] leading-[1.08] lg:text-[52px]">
-              One post can start a conversation.{' '}
-              <span className="text-gold-tint">A conversation can change what comes next.</span>
+              Get seen in January.{' '}
+              <span className="text-gold-tint">Get paid all year.</span>
             </h2>
             <p className="mt-5 max-w-[520px] text-[16px] leading-relaxed text-cream/85">
-              Join me for {WEBINAR.title}
+              Join me for {WEBINAR.title}, a free live session from The Professional
+              Visibility and Growth Course.
             </p>
             <div className="mt-7 border-t border-[#a8694a] pt-6">
               <WebinarMeta dark />
