@@ -33,14 +33,14 @@ const CHANGES = [
 ]
 
 const CREDENTIALS = [
-  'Build a community of 16,000+ professionals',
+  'Build a community of 18,000+ professionals',
   'Attract capital partners for a firm with $153M+ in assets under management',
   'Secure global speaking opportunities',
   'Earn an invitation to the UN General Assembly',
 ]
 
 const PROOF_STATS = [
-  { value: '15K+', label: 'High-value followers built organically' },
+  { value: '18K+', label: 'High-value followers built organically' },
   { value: '$40M+', label: 'Capital raised using the Professional Visibility and Growth strategy' },
   { value: '150+', label: 'Active investors attracted through content' },
 ]

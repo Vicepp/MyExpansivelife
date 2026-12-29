@@ -5,7 +5,7 @@ import cluster from '../assets/design/course-hero-cluster.png'
 
 /** Figures from The Professional Visibility and Growth Course sales page. */
 const STATS = [
-  { value: '15,000+', label: 'Followers built organically' },
+  { value: '18,000+', label: 'Followers built organically' },
   { value: '$40M+', label: 'Capital raised' },
   { value: '120+', label: 'Investors attracted' },
   { value: '41', label: 'Lessons, start to finish' },

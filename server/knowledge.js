@@ -51,7 +51,7 @@ opportunities and income — mostly through LinkedIn.
 - Formerly an ER physician working 12-hour shifts with no audience, network or platform.
 - Built her presence on LinkedIn deliberately — post by post, connection by connection.
 - Result: $153M+ in assets under management, with every capital partner found through LinkedIn content.
-- 17,000+ LinkedIn followers and a growing professional community, built organically with zero paid advertising.
+- 18,000+ LinkedIn followers and a growing professional community, built organically with zero paid advertising.
 - Her firm, Pheenyx Capital, manages $153 million in assets.
 - One LinkedIn post she shared led to a six figure partnership — the story behind the free webinar.
 - Invited to speak at the UN General Assembly; secured global speaking engagements, all attracted through content rather than cold outreach.
@@ -83,7 +83,7 @@ full lead pipeline, and sets up an analytics dashboard and operating manual,
 with ongoing monitoring and scaling support. This one starts with a strategy call.
 
 ### Results people report
-15K+ followers built organically, $40M+ raised using the The Professional Visibility and Growth Course
+18K+ followers built organically, $40M+ raised using the Professional Visibility and Growth
 strategy, 120+ active investors attracted through content.
 
 ## The other courses

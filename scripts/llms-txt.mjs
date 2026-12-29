@@ -65,7 +65,7 @@ const posts = (await fetchPublishedPosts('llms-txt')).filter((p) => !NOINDEX_SLU
 
 const header = `# My Expansive Life
 
-> My Expansive Life is the coaching and education business of Dr. Nkem Ezeamama — a former ER physician who built a LinkedIn audience of 17,000+ followers and founded Pheenyx Capital, which manages $153 million in assets. It helps professionals build visibility, income and wealth beyond a single career, mainly through LinkedIn, community and investing education.
+> My Expansive Life is the coaching and education business of Dr. Nkem Ezeamama — a former ER physician who built a LinkedIn audience of 18,000+ followers and founded Pheenyx Capital, which manages $153 million in assets. It helps professionals build visibility, income and wealth beyond a single career, mainly through LinkedIn, community and investing education.
 
 ## Key pages
 

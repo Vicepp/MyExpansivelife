@@ -198,7 +198,7 @@ export function WebinarHero() {
 /* --- stats band ----------------------------------------------------------- */
 
 const STATS = [
-  { value: '17,000+', label: 'LinkedIn followers and a growing professional community' },
+  { value: '18,000+', label: 'LinkedIn followers and a growing professional community' },
   { value: '$153M', label: 'In assets managed by Pheenyx Capital' },
   { value: '1 post', label: 'That led to a six figure partnership' },
   { value: 'Free', label: 'Live on ClickMeeting, plus my Personal Brand Playbook', accent: true },
@@ -388,7 +388,7 @@ export function WebinarAbout() {
               </p>
               <p>
                 Today, I have more than{' '}
-                <strong className="font-bold text-forest">17,000 followers</strong> and a
+                <strong className="font-bold text-forest">18,000 followers</strong> and a
                 community of professionals I help grow on LinkedIn. My firm, Pheenyx
                 Capital, manages{' '}
                 <strong className="font-bold text-forest">$153 million</strong> in assets.
